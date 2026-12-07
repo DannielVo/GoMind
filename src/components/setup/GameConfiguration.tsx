@@ -112,6 +112,7 @@ export default function GameConfiguration() {
         </div>
       </section>
 
+      {/* TODO: CHO PHÉP PLAYER CHỌN ĐEN/TRẮNG ==> HIỆN CÂU DESC CHO PHÙ HỢP */}
       <div className="flex items-center gap-3 rounded-xl border border-border bg-primary-light p-3">
         <div
           aria-hidden="true"
