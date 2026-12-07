@@ -1,0 +1,8 @@
+.dialog::backdrop {
+  background: var(--color-modal-overlay);
+  backdrop-filter: blur(3px);
+}
+
+:global(html:has(dialog[data-game-dialog][open])) {
+  overflow: hidden;
+}
